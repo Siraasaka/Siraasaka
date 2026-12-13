@@ -1,10 +1,10 @@
 # Muhammad Ikhwan Maulana
 
-Saya lulusan Teknik Komputer Universitas Syiah Kuala, angkatan 2022, lulus 2026 dengan IPK 3,51. Tinggal di Banda Aceh.
+Fresh graduate S1 Teknik Komputer, Universitas Syiah Kuala (IPK 3,51/4,00). Sertifikasi BNSP *Perekayasaan Perangkat IoT*.
 
-Pekerjaan yang paling saya nikmati ada di dua ujung: menulis firmware untuk perangkat kecil, dan membangun antarmuka web yang menampilkan datanya. Skripsi saya soal integrasi Self-Sovereign Identity ke handshake TLS 1.3 di ESP32. Proyek terbaru saya sistem hidroponik yang sekarang dipakai kebun Hino Garden.
+Memiliki pengalaman mengembangkan sistem dari sisi hardware hingga software, mulai dari firmware ESP32, integrasi sensor dan komunikasi MQTT, hingga pengembangan aplikasi web dan mobile. Skripsi saya berfokus pada integrasi Self-Sovereign Identity ke dalam handshake TLS 1.3 pada ESP32 menggunakan wolfSSL. Saya juga mengembangkan sistem hidroponik berbasis IoT yang telah diterapkan di Hino Garden.
 
-Sekarang mencari posisi di bidang IoT/embedded atau full-stack web.
+Tertarik pada posisi IoT/Embedded Systems Engineer maupun Full-Stack Web Developer, khususnya pekerjaan yang menghubungkan sistem perangkat keras, komunikasi data, dan aplikasi.
 
 ## Proyek
 
